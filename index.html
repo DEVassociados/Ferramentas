@@ -48,7 +48,7 @@
     <p class="mt-4 text-xs text-gray-600 dark:text-gray-400">
       URL da pasta com ferramentas externas (GitHub raw):
     </p>
-    <input id="repoURL" type="text" value="https://raw.githubusercontent.com/DEVassociados/Ferramentas/main/Ferramentas/" class="w-full mt-2 p-1 text-xs rounded border dark:bg-gray-800" />
+    <input id="repoURL" type="text" value="https://raw.githubusercontent.com/DEVassociados/Ferramentas/main/ferramendas/" class="w-full mt-2 p-1 text-xs rounded border dark:bg-gray-800" />
     <button onclick="listarFerramentasRepo()" class="mt-2 w-full bg-primary text-white py-1 text-sm rounded">🔍 Buscar Ferramentas</button>
   </aside>
 
@@ -69,7 +69,7 @@
         lista.innerHTML = '';
 
         data.forEach(file => {
-          if (file.name.endsWith('.html')) {
+          if (file.type === 'file') {
             const li = document.createElement('li');
             const btn = document.createElement('button');
             btn.textContent = '📥 ' + file.name;
